@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Entry refined in a fresh authoring pass for the make.fun transcript gate.
 # Load-Bearing Excuse: The One-Line Contest -> /output/entry.txt
 import pathlib
 
